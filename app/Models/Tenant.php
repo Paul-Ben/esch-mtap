@@ -1,0 +1,21 @@
+<?php
+
+namespace App\Models;
+
+use Illuminate\Database\Eloquent\Factories\HasFactory;
+use Illuminate\Database\Eloquent\Model;
+
+class Tenant extends Model
+{
+    /** @use HasFactory<\Database\Factories\TenantFactory> */
+    use HasFactory;
+
+    protected $fillable = [
+        'name',
+        'subdomain',
+        'logo_url',
+        'primary_color',
+        'secondary_color',
+        'status',
+    ];
+}
